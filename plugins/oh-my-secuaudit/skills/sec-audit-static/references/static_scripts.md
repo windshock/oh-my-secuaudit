@@ -19,6 +19,7 @@ Canonical automation scripts (repo `tools/scripts/`):
 - `extract_function_context.py`: line-hit -> function/method context extractor (tree-sitter first, fallback chain)
 - `extract_endpoints_rg.py`: Spring/Kotlin endpoint inventory (rg/regex, low-cost)
 - `extract_endpoints_treesitter.py`: Spring/Kotlin endpoint inventory (tree-sitter, higher precision)
+- `extract_spring_boot_oas.py` + `ExtractOas.java`: compiled Spring MVC mapping inventory from one executable Boot JAR; see `references/compiled_spring_endpoints.md`
 - `migrate_test_groups.py`: internal migration utility (use only if needed)
 - `rename_remove_prefix.py`: internal rename utility (use only if needed)
 - `manage_state_store.py`: initialize and manage State Store (SQLite) for candidate/run/artifact/coverage/log data
